@@ -103,6 +103,17 @@ Tools, OS & Platforms
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Eyad-Elghonemy&theme=tokyonight&hide_border=true" />
 </p>
 
+
+## 📊 My 2026 Git Wrapped
+
+<p align="center">
+  <a href="https://git-wrapped.com/profiles/Eyad-Elghonemy">
+    <img src="RAW_IMAGE_URL_HERE" alt="My 2026 Git Wrapped" width="500" />
+  </a>
+</p>
+
+
+
 <h3 align="center">🐍A snake eating my contributions graph
 </h3>
 
