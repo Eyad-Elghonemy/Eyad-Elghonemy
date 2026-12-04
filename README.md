@@ -104,14 +104,13 @@ Tools, OS & Platforms
 </p>
 
 
-## 📊 My 2026 Git Wrapped
+## My 2026 Git Wrapped
 
 <p align="center">
   <a href="https://git-wrapped.com/profiles/Eyad-Elghonemy">
-    <img src="RAW_IMAGE_URL_HERE" alt="My 2026 Git Wrapped" width="500" />
+    <img src="https://raw.githubusercontent.com/Eyad-Elghonemy/Eyad-Elghonemy/main/git-wrapped-Eyad-Elghonemy-2026.png" alt="My 2026 Git Wrapped" width="500" />
   </a>
 </p>
-
 
 
 <h3 align="center">🐍A snake eating my contributions graph
