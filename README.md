@@ -112,7 +112,6 @@ Tools, OS & Platforms
   </a>
 </p>
 
-
 <h3 align="center">🐍A snake eating my contributions graph
 </h3>
 
