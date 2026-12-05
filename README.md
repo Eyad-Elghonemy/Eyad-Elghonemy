@@ -103,7 +103,6 @@ Tools, OS & Platforms
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Eyad-Elghonemy&theme=tokyonight&hide_border=true" />
 </p>
 
-
 ## My 2026 Git Wrapped
 
 <p align="center">
